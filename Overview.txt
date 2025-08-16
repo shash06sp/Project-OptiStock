@@ -1,0 +1,40 @@
+# Overview of Project OptiStock
+# Main Project Problem - Optimizing Inventory Costs Through Predictive Analytics
+
+# Problem Statement 
+
+The core business problem is the inefficient management of inventory levels, driven
+by an inability to accurately anticipate future demand. This inefficiency manifests 
+in three primary areas of financial and operational drain:
+
+1. Excess Inventory: Over-ordering leads to elevated holding costs, including expenses
+for storage, insurance, security, and capital depreciation. It also increases the risk of product obsolescence.
+
+2. Insufficient Inventory: Under-ordering results in stockout events. These events cause 
+immediate revenue loss from missed sales and inflict long-term damage through
+diminished customer satisfaction and brand loyalty.
+
+3. Suboptimal Ordering Cadence: A lack of foresight in ordering leads to either frequent, 
+small-batch orders that inflate transactional and administrative costs, or reactive, 
+large orders that disrupt supply chain stability.
+
+# The root cause is a reliance on reactive decision-making rather than a proactive, predictive strategy. 
+The objective of this project is to replace this paradigm with a system that foresees demand and prescribes optimal actions
+=====================================================================================================================================
+
+# Project Objectives
+
+1. Primary Objective: To design and implement a prescriptive analytics model that determines the 
+optimal weekly ordering strategy for a selected product over a multi-week planning horizon. 
+The model's prime directive is to minimize the total expected inventory-related costs.
+
+2. Secondary Objectives:
+
+i) To develop and validate a robust time-series forecasting model that provides accurate, 
+forward-looking demand predictions.
+
+ii) To create a mathematical optimization model that explicitly quantifies and balances 
+the financial trade-offs between holding, stockout, and ordering costs.
+
+iii) To produce a clear, actionable, and repeatable ordering plan that can guide weekly 
+replenishment decisions.
